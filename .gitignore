@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.npm/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary/Test results
+*.txt
+*.json
+llm_result.bin
+api_debug_out*
+cs_debug_out*
+hb_debug_status.txt
+health_check_report.txt
+inspection_output*
+analytics_test_results*
+api_test_results.txt
+final_check*
+final_verification.txt
+creds_eval.txt
+current_creds.txt
+conflicts.txt
+db_error.txt
+debug_single_test.txt
